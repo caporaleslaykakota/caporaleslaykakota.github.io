@@ -82,7 +82,6 @@ function renderSite(s) {
     text('email', s.contactData.email);
     text('footerCopy', `${new Date().getFullYear()} · ${s.footer.copy}`);
     
-    link('heroJoin', s.links.application);
     link('joinButtonLink', s.links.application);
     link('whatsapp', s.links.whatsapp);
     link('waContact', s.links.whatsapp);
