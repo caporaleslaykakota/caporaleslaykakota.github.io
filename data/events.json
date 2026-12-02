@@ -38,5 +38,15 @@
     "place": "Concha Acústica Campo de Marte, Lima",
     "description": "",
     "public": true
+  },
+  {
+    "id": "7F47F4DA",
+    "type": "Evento",
+    "date": "2026-12-08",
+    "time": "14:00:00",
+    "title": "Yunza Wayki",
+    "place": "Av. Cajamarquilla 1439. Urb. Zarate. SJL",
+    "description": "Club Campestre El Huerto de mi Amada - Organizado por: Waykis La Manada Lima - Morenada Laykakota",
+    "public": true
   }
 ]
