@@ -20,13 +20,23 @@
     "public": true
   },
   {
-    "id": "7F47F4DA",
-    "type": "Evento",
-    "date": "2026-12-08",
-    "time": "14:00:00",
-    "title": "Yunza Wayki",
-    "place": "Av. Cajamarquilla 1439. Urb. Zarate. SJL",
-    "description": "Club Campestre El Huerto de mi Amada - Organizado por: Waykis La Manada Lima - Morenada Laykakota",
+    "id": "22FA8AA0",
+    "type": "Ensayo",
+    "date": "2026-12-17",
+    "time": "19:00:00",
+    "title": "Ensayo",
+    "place": "Concha Acústica Campo de Marte, Lima",
+    "description": "",
+    "public": true
+  },
+  {
+    "id": "FFFDA98B",
+    "type": "Ensayo",
+    "date": "2026-12-21",
+    "time": "19:00:00",
+    "title": "Ensayo",
+    "place": "Paseo de los Héroes Navales, Lima",
+    "description": "Ultimo ensayo del 2026",
     "public": true
   }
 ]
