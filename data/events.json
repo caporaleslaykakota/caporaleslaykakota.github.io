@@ -18,5 +18,15 @@
     "place": "Paseo de los Héroes Navales, Lima",
     "description": "Ultimo ensayo del 2026",
     "public": true
+  },
+  {
+    "id": "F28C790A",
+    "type": "Ensayo",
+    "date": "2027-01-04",
+    "time": "19:00:00",
+    "title": "Ensayo",
+    "place": "Paseo de los Héroes Navales, Lima",
+    "description": "Primer ensayo del 2027",
+    "public": true
   }
 ]
