@@ -1,15 +1,5 @@
 [
   {
-    "id": "FFFDA98B",
-    "type": "Ensayo",
-    "date": "2026-12-21",
-    "time": "19:00:00",
-    "title": "Ensayo",
-    "place": "Paseo de los Héroes Navales, Lima",
-    "description": "Ultimo ensayo del 2026",
-    "public": true
-  },
-  {
     "id": "F28C790A",
     "type": "Ensayo",
     "date": "2027-01-04",
